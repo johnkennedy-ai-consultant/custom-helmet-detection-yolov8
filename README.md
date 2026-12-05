@@ -79,6 +79,14 @@ The trained model was evaluated on a separate test dataset.
 | mAP@50 | 69.14% |
 | mAP@50–95 | 35.15% |
 
+## Model Performance Visualizations
+
+### Training Results
+![Training Results](results/training_results.png)
+
+### Test Confusion Matrix
+![Test Confusion Matrix](results/test_confusion_matrix.png)
+
 ### Class-wise Test Performance
 
 | Class | Precision | Recall | mAP@50 | mAP@50–95 |
