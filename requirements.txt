@@ -1,0 +1,5 @@
+ultralytics==8.4.226
+opencv-python
+numpy
+matplotlib
+PyYAML
